@@ -65,4 +65,7 @@ Advanced Engineering Concepts
 * Machine learning and Data Mining
 * System Administration
 * [The Twelve Factor App](https://12factor.net/)
+* Career & Internship Preparation
+  * [Tivrin Open-Source Tech Internships 2026](https://github.com/Tivrin/tech-internships-2026)
+  * [Tivrin ATS Resume Templates & STAR Interview Frameworks](https://github.com/Tivrin/ats-resume-and-negotiation-templates)
 
